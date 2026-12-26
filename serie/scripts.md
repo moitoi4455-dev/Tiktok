@@ -29,3 +29,5 @@ Indices honnêtes déjà montrés : l'ombre avec un chignon en bas de la photo, 
 15. Et toi, à qui tu donnerais tout ?
 La dernière photo reprend la même arche de fleurs, papi en costume, mamie en robe, Jeanne à côté, ombre avec bonnet à pompon.
 Étiquette : « PARTIE 2 (FIN) ». Durée visée 61 à 68 s.
+
+Partie 2 réalisée et publiée le 2026-12-26 à 17h : textes exacts dans la liste LIG de partie2.py.
