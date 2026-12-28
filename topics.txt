@@ -1,4 +1,5 @@
 # Sujets deja publies : ne jamais les refaire, ni en copie proche
+# Réglage du 2026-12-28 (demande de l'utilisateur) : 2 vidéos par jour au lieu de 3, à 7h20 et 17h20. Plus de vidéo à 12h20 ; répartir les genres sur ces deux horaires.
 2026-12-16 | Histoire d'Elisabeth Bathory | histoire vraie
 2026-12-17 | Histoire de Childéric Ier | histoire vraie, rois de France
 2026-12-18 | Histoire de Clovis Ier | histoire vraie, rois de France
