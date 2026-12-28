@@ -1,0 +1,3 @@
+# Compte TikTok musique (moitoi5903) : videos deja faites, ne jamais les refaire
+# Code d'exemple : musique/chanson.py (+ gens.py, lieux.py, son.py) avec serie/moteur.py dans le meme dossier
+2026-12-28 12h | « Ce n'est qu'un au revoir » (Auld Lang Syne) : magasins japonais qui ferment, « au revoir » barre, poete ecossais en 1788, deux amis d'enfance separes par la mer qui se retrouvent, pretre et scouts en 1920, lucioles au Japon, hymne en Coree, radio de New York en 1929 ; « tu appellerais qui ? » | histoire vraie avec retournement
